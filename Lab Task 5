@@ -1,0 +1,95 @@
+# MATH MODULE
+
+# import math
+# print(math.pi)
+# print(math.factorial(7))
+# print(math.sqrt(225))
+# print(math.pow(3,4))
+# print(math.fmax(3,0.3))
+# print(math.fmin(3,45))
+# print(math.floor(8.7))
+# print(math.ceil(8.7))
+# print(math.lcm(12,18))
+# print(math.remainder(25,4))
+
+# RANDOM MODULE
+
+# import random as r
+# print(r.random)
+# print(r.randint(1,100))
+# print(r.randrange(10,50,5))
+# a=["Deepak","Rajan","Hari","Devon","Cristiano"]
+# print(r.choice(a))
+# print(r.randrange(1,7))
+# print(r.randint(1234,5678))
+
+# TIME MODULE
+
+# import time as t
+# print(t.ctime())
+# print(t.strftime("%Y"))
+# print(t.strftime("%H:%M:%S"))
+# print(t.strftime("%d:%m:%y"))
+# print("Welcome",t.sleep(5))
+
+# PYWHATKIT MODULE
+
+# import pywhatkit as pk
+# print(pk.search("Python Tutorials"))
+# print(pk.playonyt("Python Tutorials"))
+# print((pk.info("python")))
+# print(pk.sendwhatmsg("+919500613337","Hello!",12,14))
+# print(pk.show_history())
+
+# DATETIME MODULE
+
+# import datetime as dt
+# print(dt.datetime.now())
+# now=dt.datetime.now()
+# print(now)
+# print(now.date())
+# print(now.strftime("%D-%M-%Y"))
+# print(now.strftime("%H-%M-%S"))
+# print(now.weekday())
+# print(now.microsecond)
+
+# CALENDAR MODULE
+
+# import calendar as c
+# print(c.calendar(2027))
+# print(c.month(2026,12))
+# print(c.isleap(2028))
+# print(c.month_name[5])
+# print(c.monthcalendar(2028,2))
+# print(c.leapdays(2020,2030))
+
+# WEBBROWSER MODULE
+
+# import webbrowser as wb
+# print(wb.open('https://google.com'))
+# print(wb.open('https://hackerrank.com'))
+# print(wb.open_new_tab("https://github.com"))
+
+# PILLOW MODULE
+
+# from PIL import Image
+# img=Image.open(r"C:\Users\chatr\Downloads\PC WP1.jpg")
+# img.show()
+# img.rotate(90)
+# img.rotate(180)
+# img.save(r"C:\Users\chatr\Downloads\BH INTST.jpg")
+
+# MINI PROJECT CHALLENGES
+
+# Random OTP Generation
+# import random as r
+# print("OTP:",r.randint(1234,5678))
+
+# Digital Clock
+# import datetime as dt
+# print(dt.datetime.now())
+
+# Student Birthday Calendar
+# import calendar as c
+# bday=int(input("Enter a day of birth: "))
+# print(c.month(2026,bday))
