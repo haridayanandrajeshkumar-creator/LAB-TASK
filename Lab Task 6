@@ -1,0 +1,112 @@
+# STUDENT PROJECT
+# SMART STUDENT ASSISTANT
+import os
+import datetime as dt
+import calendar as c
+import webbrowser as wb
+import time as t
+import pyttsx3 as p
+import plyer as pl
+import winsound as ws
+import qrcode as qr
+from PIL import Image
+print("======================================================")
+print("            SMART STUDENT ASSISTANT")
+print("======================================================")
+print("1. Add Study Task")
+print("2. View All Tasks")
+print("3. Search Task")
+print("4. Update Task")
+print("5. Delete Task")
+print("6. Display Current Date and Time")
+print("7. Display Monthly Calendar")
+print("8. Check Pending and Overdue Tasks")
+print("9. Voice Assistant")
+print("10. Desktop Notification")
+print("11. Play Alert Sound")
+print("12. Open Educational Websites")
+print("13. Generate QR Code")
+print("14. File Handling Operations")
+print("15. Exit")
+ch=int(input("Enter your choice: "))
+if ch==1:
+    print("1. Add Study Task")
+    a=str(input("Enter Task Name:"))
+    b=input("Enter Due Date(DD-MM-YYYY):")
+    print("Task Added Successfully!!")
+if ch==2:
+    print("2. View all task")
+    def view_task():
+        if len(tasks) == 0:
+            print("No task available")
+        else:
+            for task in tasks:
+                print("Tasks:", task["Name"])
+                print("Date:", task["date"])
+    view_task()
+if ch==3:
+    print("Search Task")
+    n = input("Search name: ")
+    for t in tasks:
+        if n in t["Name"]:
+            print(t["Name"], t["date"])
+if ch==4:
+    print("4. Update Task")
+    tasks = []
+    def update_task():
+        print(tasks)
+        n = int(input("Enter task number: "))
+        new_task = input("Enter new task: ")
+        tasks[n - 1]["name"] = new_task
+        print("Task updated successfully!")
+if ch==5:
+    print("5. Delete Task")
+    def delete_task():
+        print(tasks)
+        n = int(input("Enter task number to delete: "))
+        tasks.pop(n - 1)
+        print("Task deleted successfully!")
+    delete_task()
+if ch==6:
+    print("6. Display Current Date and Time")
+    print(t.strftime("Current Date:""%d-%m-%y"))
+    print(t.strftime("Current Time:""%H:%M AM"))
+if ch==7:
+    print("7. Display Monthly Calendar")
+    m=int(input("Enter Month: "))
+    y=int(input("Enter Year: "))
+    print(c.month(y,m))
+# if ch==8:
+#     print("8. Check Pending and Overdue Tasks")
+if ch==9:
+    print("9. Voice Assistant")
+    engine = pyttsx3.init()
+    engine.setProperty('rate',120)
+    engine.say("Tasks are pending")
+    engine.runAndWait()
+if ch==10:
+    print("10. Desktop Notification")
+    print(ws.MessageBeep(ws.MB_OK))
+if ch==11:
+    print("11. Play Alert Sound")
+    print(ws.MessageBeep(ws.MB_ICONEXCLAMATION))
+if ch==12:
+    print("12. Open Educational Websites")
+    url=input("Enter URL:")
+    wb.open(url)
+if ch==13:
+    print("13. Generate QR Code")
+    website = "https://www.magnetbrains.com"
+    img = qrcode.make(website)
+    img.save("qrcode.png")
+    print("QR Code Generated!!")
+# if ch==14:
+#     print("14. File Handling Options")
+if ch==15:
+    print("15. Exit")
+    print("Thank You For Using ")
+    print("SMART STUDENT ASSISTANT")
+else:
+    print("Invalid Choice")
+
+
