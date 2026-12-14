@@ -1,0 +1,118 @@
+# import matplotlib.pyplot as plt
+# LINE PLOT
+# STUDENT MARKS
+
+# student=["Mathiraj","Deepak","Hari","Badriga","Keerthi"]
+# marks=[50,60,80,60,50]
+# plt.plot(student,marks)
+# plt.title("Students mark")
+# plt.xlabel("Students")
+# plt.ylabel("Marks")
+# plt.show()
+
+# MONTHLY TEMPERATURE
+
+# month=["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE"]
+# temp=[25,30,35,40,40,40]
+# plt.plot(month,temp)
+# plt.title("Monthly Temperatures")
+# plt.xlabel("MONTH")
+# plt.ylabel("TEMPERATURE")
+# plt.show()
+
+# STUDENT MARK IN 5 SUB
+
+# sub=["Physics","Chemistry","Biology","Computer Science","English"]
+# marks=[50,60,80,60,50]
+# plt.plot(sub,marks)
+# plt.title("Students mark in 5 subjects")
+# plt.xlabel("SUBJECT")
+# plt.ylabel("MARKS")
+# plt.show()
+
+# BAR PLOT
+
+# COMPARING MARKS OF A STUDENT IN 5 SUBJECTS
+
+# sub=["Physics","Chemistry","Biology","Computer Science","English"]
+# marks=[50,60,80,60,50]
+# plt.bar(sub,marks)
+# plt.title("Mark Comparison")
+# plt.xlabel("Subjects")
+# plt.ylabel("Marks")
+# plt.show()
+
+# SALES OF 4 PRODUCTS
+
+# prod=["Hotwheels","RC Car","Monster ULTRA WHITE","Diet Coke"]
+# sold=[110,100,500,250]
+# plt.bar(prod,sold)
+# plt.title("Sales Comparison")
+# plt.xlabel("PRODUCT")
+# plt.ylabel("SALES per UNIT")
+# plt.show()
+
+# STUDENTS IN DEPARTMENTS
+
+# dept=["IT","MECH","CSE","EEE","ECE"]
+# str=[50,60,80,60,50]
+# plt.bar(dept,str)
+# plt.title("Strength Analysis")
+# plt.xlabel("Department")
+# plt.ylabel("Strength")
+# plt.show()
+
+# SCATTER PLOT
+
+#Scatter Plot
+
+# x = [2, 4, 6, 8, 10]
+# y = [10, 20, 30, 40, 50]
+# plt.scatter(x, y, color='red')
+# plt.title("Scatter Plot Example")
+# plt.show()
+
+# Relation b/w study hour & exam Mark
+
+# shr= [2, 4, 6, 8, 10]
+# mark= [60, 45.5, 80, 55, 100]
+# plt.scatter(shr,mark, color='turquoise')
+# plt.title("Scatter Plot Example")
+# plt.show()
+
+# Scatter plot using 3 colours
+
+# x = [2, 4, 6, 8, 10]
+# y = [10, 20, 30, 40, 50]
+# plt.scatter(x,y,color='red')
+# plt.title("Scatter Plot Example")
+# plt.show()
+
+# HISTOGRAM
+
+# MARKS OF 10 STUDENTS
+
+# mark=[50,60,55,65.5,80,90,92,100,70]
+# plt.hist(mark,bins=5)
+# plt.title("Histogram")
+# plt.xlabel("Students")
+# plt.ylabel("Marks")
+# plt.show()
+
+# AGE DISTRIBUTION
+
+# age=[50,60,55,65.5,80,90,92,100,70,22,24,19,1,16,110]
+# plt.hist(age)
+# plt.title("Histogram")
+# plt.xlabel("Students")
+# plt.ylabel("Marks")
+# plt.show()
+
+# RANDOM STUDENT MARK
+
+# mark=[50,60,55,65.5,80,90,92,100,70]
+# plt.hist(mark,bins=5)
+# plt.title("Histogram")
+# plt.xlabel("Students")
+# plt.ylabel("Marks")
+# plt.show()
