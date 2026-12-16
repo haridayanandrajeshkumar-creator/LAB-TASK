@@ -116,3 +116,83 @@
 # plt.xlabel("Students")
 # plt.ylabel("Marks")
 # plt.show()
+
+# SCIPY
+
+import scipy as s
+
+#SCIENTIFIC CONSTANTS
+
+# from scipy import constants
+# print("Speed of light",constants.c)
+# print("Gravity:",constants.g)
+# print("Pi:",constants.pi)
+# print("Standard Gravity:",constants.G)
+
+# STATISTICS
+
+# from scipy import stats
+# marks = [50, 60, 70, 80, 90]
+# print("Mean:",stats.tmean(marks))
+# numbers = [10, 20, 20, 30, 40, 20, 50]
+# print("Mode:",stats.mode(marks))
+
+# mark=[50,40,50,60,70,80,95,100,65,90]
+# print("Mean:",stats.tmean(mark))
+# print("Mode:",stats.mode(mark))
+
+# OPTIMIZATION
+
+from scipy import optimize
+from scipy.optimize import minimize
+# def fun(x):
+#     return x**2+5*x+5
+# result=minimize(fun,0)
+# print("Minimum value:",result.fun)
+
+# def fun(x):
+#     return x**2-4*x+4
+# result=minimize(fun,0)
+# print("Minimum value:",result.fun)
+
+# def fun(x):
+#     return x**2+6*x+8
+# result=minimize(fun,0)
+# print("Minimum point:",result.x)
+
+# TURTLE GRAPHICS
+
+# import turtle
+# t=turtle.Turtle()
+# t.shape("turtle")
+# t.forward(150)
+# turtle.done()
+
+# t=turtle.Turtle()
+# for i in range(3):
+#     t.forward(100)
+#     t.left(120)
+# turtle.done()
+
+# t=turtle.Turtle()
+# t.circle(80)
+# turtle.done()
+
+# t=turtle.Turtle()
+# color=["red","blue","green","orange"]
+# for i in range(36):
+#     t.color(color[i%4])
+#     t.forward(100)
+#     t.right(100)
+#     t.right(90)
+# turtle.done()
+
+# turtle.shape("arrow")
+# turtle.forward(100)
+# turtle.done()
+# turtle.shape("turtle")
+# turtle.forward(100)
+# turtle.done()
+# turtle.shape("circle")
+# turtle.forward(100)
+# turtle.done()
