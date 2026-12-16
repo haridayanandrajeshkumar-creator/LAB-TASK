@@ -1,0 +1,168 @@
+PART 1
+f=open("WELCOME.TXT","w")
+f.write("Welcome to Python Programming")
+print("File Created and Written")
+f.close()
+
+f=open("Student.txt","w")
+f.write(("Name:Hari Dayanand\n"
+         "Dept:Biotech\n"
+         "Age:19\n"
+         "Mark:95"))
+f.close()
+
+f=open("Student.txt","r")
+l=f.read()
+print(l)
+f.close()
+
+f = open("student.txt", "a")
+f.write("\nPhone Number: 950071337")
+f.close()
+
+import os
+print(os.path.exists("Student.txt"))
+
+import os
+file = ("old.txt")
+if os.path.exists(file):
+    os.remove(file)
+    print("File deleted successfully")
+else:
+    print("File does not exist")
+
+f=open("Student.txt","r")
+for line in f:
+    print(line.strip())
+f.close()
+
+with open("Random.txt","w") as f:
+    f.write(("Hello World\n"
+             "Python is a programming language\n"
+             "It is easily understood by humans \n"))
+f.close()
+
+PART2
+
+with open("Student.txt","r")as f:
+    a=f.read()
+    b=a.strip()
+print("Total:",len(a))
+f.close()
+
+with open("Student.txt","r") as f:
+  text=f.read()
+  words=text.split()
+  print("Total words:", len(words))
+f.close()
+
+with open("Student.txt","r") as f:
+  lines=f.readlines()
+  count=len(lines)
+print(f"Total lines:",count)
+f.close()
+
+c=0
+with open("Student.txt","r") as f:
+    for l in f:
+        c+=l.lower().count("a")
+print(f"The letter 'a' appears",c,"times.")
+f.close()
+
+n="Lewis","Max","Kimi","George","Charles"
+with open("name.txt","w") as f:
+    for name in n:
+        f.write(name+"\n")
+with open("name.txt","r") as f:
+    for line in f:
+        print(line.strip())
+     f.close()
+
+with open("sent.txt","w") as f:
+    f.write("Hello World!\n"
+            "Python is a very useful programming language.\n"
+            "It is easily Understood by humans")
+    f.close()
+with open("sent.txt","r") as f:
+    for line in f:
+        if "Python" in line:
+            print(line.strip())
+    f.close()
+
+PART3
+
+try:
+    n=int(input("Enter a Number:"))
+except ValueError:
+    print("Not a Number")
+
+try:
+    n=int(input("Enter a number:"))
+    m=int(input("Enter a number:"))
+    d=n/m
+    print("Divisible")
+except ZeroDivisionError:
+    print("Not Divisible by zero")
+
+try:
+    n="Hello World"+1
+except TypeError:
+    print("String nd integer not addable")
+
+try:
+    l=["Lewis","Max","George","Charles","Kimi"]
+    print(l[6])
+except IndexError:
+    print("Undefined Index")
+
+try:
+    d={"name":"Lewis","course":"Formula 1"}
+    print(d["age"])
+except KeyError:
+    print("Wrong Key")
+
+age=int(input("Enter age:"))
+if age<18:
+    raise ValueError("Cant register")
+else:
+    print("Registered")
+
+PART4
+
+try:
+    n=int(input("Enter a Number:"))
+    m=int(input("Enter a Number:"))
+    x=n/m
+except ValueError:
+    print("Wrong Input")
+except ZeroDivisionError:
+    print("Unable to divide by zero")
+
+try:
+    n=int(input("Enter a number:"))
+    if n<0:
+        print("Enter a positive number")
+except ValueError:
+    print("Enter a Valid Number")
+else:
+    print("Number Is Positive")
+
+num=int(input("Enter A Number:"))
+if num<0:
+    raise ValueError("Number cannot be negative")
+else:
+    print("Number entered is valid")
+
+try:
+    f=open("Python.txt","r")
+except FileNotFoundError:
+    print("File not found")
+
+try:
+    n=int(input("Enter a Number:"))
+    m=int(input("Enter a Number:"))
+    x=n/m
+except ValueError:
+    print("Enter a valid input")
+except ZeroDivisionError:
+    print("Unable to divide by zero")
